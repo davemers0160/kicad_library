@@ -1,0 +1,120 @@
+(footprint "1x2 header pin male"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.24 -5.53 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f52399b3-a7c7-4bd8-b152-f5226ac21afa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "1x2 header pin male"
+		(at -0.24 -4.03 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "37d134c1-c12a-4989-a288-c87a226c4e25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at -0.24 -5.03 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75d46c3d-6b9b-4e5e-a17e-5b47e774e97f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.24 -5.03 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ecdab02e-f090-404c-a254-68e6d528cdfe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.24 -5.03 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2aaa3a6-b83b-4ccc-83ae-bcc6aa59ece6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.21 -1.17)
+		(end 3.83 1.33)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "82e3f6cd-2dc5-439a-b043-8c94a7be2817")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.24 -2.53 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2b3e9d0c-75cc-45de-977f-dd70c811eef3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.04 0.08)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10ea0b88-0e2d-4fe5-9494-b5c07ebef8fc")
+	)
+	(pad "2" thru_hole circle
+		(at 2.58 0.08)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a217088-e2b1-46a6-9c7d-97315f5ed9d8")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/2-Pin Header - Male - 2.54mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

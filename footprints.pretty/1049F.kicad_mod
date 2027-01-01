@@ -1,0 +1,234 @@
+(footprint "1049F"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 4.4 1.65 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aa7210c6-915a-47fa-954a-dcce813f42f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1049F"
+		(at 0.05 -8.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "910c84e0-9d33-4bae-b6ab-3eeaf017ee49")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86d7975f-8d61-4e79-bafc-c2b801b3bebd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a397400-e54e-4e0d-a3b8-2ddf2c1d1866")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26b4f664-ea47-4042-9f74-62e18f151232")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2 -1.4)
+		(end -2 4.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04aaae80-22c9-4acf-9dd9-41e515a0aa42")
+	)
+	(fp_line
+		(start -2 4.35)
+		(end 2 4.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6bdc0fd-567f-4e8c-bda7-8c8c978c1842")
+	)
+	(fp_line
+		(start 2 -1.4)
+		(end -2 -1.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6414efd-c3cc-4c7d-b8d4-887744edb91c")
+	)
+	(fp_line
+		(start 2 4.35)
+		(end 2 -1.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb99a5f0-8165-4cc5-9c64-4198f3bae633")
+	)
+	(fp_line
+		(start -2 -4.95)
+		(end -2 -3.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3ee698bf-eefd-412e-8fb6-553bcab0b93d")
+	)
+	(fp_line
+		(start -2 -3.85)
+		(end 2 -3.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "42e3101d-8836-432e-8d48-7152d85711c0")
+	)
+	(fp_line
+		(start -2 -3.8)
+		(end -2 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "bdebd029-8341-4dd2-85e1-e721eaa7db14")
+	)
+	(fp_line
+		(start -2 4.1)
+		(end -2 11.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "91234425-2a62-4c79-a20a-8a38b6b78b58")
+	)
+	(fp_line
+		(start -2 11.45)
+		(end 2 11.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0d50bfff-b198-4ebc-be04-9284701d4e3e")
+	)
+	(fp_line
+		(start 2 -4.95)
+		(end -2 -4.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0364721b-2722-4316-88c4-e198ed2efe1d")
+	)
+	(fp_line
+		(start 2 -3.8)
+		(end 2 -4.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "44518938-bd83-4fbd-b254-74660e7fd106")
+	)
+	(fp_line
+		(start 2 -3.8)
+		(end 2 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "dc76ac81-2b62-4ba2-ae25-10df52755e13")
+	)
+	(fp_line
+		(start 2 11.45)
+		(end 2 4.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "e8828c98-88d2-4cf7-b576-5aec4c3d4788")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.05 -6.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a2433c90-b702-49f0-a564-d5132922aa71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.9812 1.9812)
+		(drill 1.9812)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "4dac51ad-8916-4d85-a996-1dba5c2b11d2")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 2.97)
+		(size 1.9812 1.9812)
+		(drill 1.9812)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "47c0b20b-35fc-4331-a2e2-18d5b7e42e21")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/515-1049F.stp"
+		(offset
+			(xyz 0 -11.6 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

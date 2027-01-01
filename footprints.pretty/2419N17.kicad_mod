@@ -1,0 +1,110 @@
+(footprint "2419N17"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.874 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0d8fc35b-dc0f-4e3b-8524-a18d3ce5512a")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" "2419N17"
+		(at 5.08 -12.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4d51113e-d28d-4e21-a664-41bdb46f452b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "2419N17"
+		(at 5.08 -13.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59cb9d30-27f7-470b-bbdf-333bc308160d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 5.08 -13.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71dc84ea-cad8-4974-80a2-2b4ae360f4a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 5.08 -13.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cdffc563-c8a1-4ed7-beef-f3787fa6bf90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -3.556 -6.858)
+		(end 3.556 6.858)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "107bd40a-cc20-4a37-98ab-84ad07a20251")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.08 -11.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "03fe52a1-b476-4451-a6af-33a7248d09d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 6.35 12.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ecb228e4-814f-4971-a72a-beb0f40f833a")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/2419N17_Battery Contact.STEP"
+		(offset
+			(xyz 0 -6.604 -4.064)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 -90 0)
+		)
+	)
+)

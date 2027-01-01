@@ -1,0 +1,101 @@
+(footprint "0900-3-15"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1b4aee9f-6211-403b-aa02-7fdfd570f780")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" "0900-3-15"
+		(at -13 -6.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "aa8a8441-c7b8-48d9-aab4-6410f079f1fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "0900-3-15"
+		(at -13 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b065a73e-bb3e-4502-8a4c-ece738520983")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -13 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25a6fc1a-9aa6-497c-8738-1876773e1237")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -13 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd12ef6c-99a0-42dd-b102-913d9b062f14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_text user "${REFERENCE}"
+		(at -13 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4ac5c1a2-c152-407d-82da-7a89a0a6f169")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 1.7272)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "997582f7-af6e-484d-bf0d-2261fffb5b48")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/900-3-15.step"
+		(offset
+			(xyz 0 0 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 180 0)
+		)
+	)
+)

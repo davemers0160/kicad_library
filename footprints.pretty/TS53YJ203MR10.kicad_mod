@@ -1,0 +1,219 @@
+(footprint "TS53YJ203MR10"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "TS53YJ203MR10-3")
+	(tags "Variable Resistor")
+	(property "Reference" "VR**"
+		(at 4.4704 0.2032 0)
+		(layer "F.SilkS")
+		(uuid "85f2b4ff-f74d-4569-8de1-b2b32d0f134c")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" ""
+		(at -0.15 -4.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6c907c8b-ca3d-4733-9486-7a4b600c0022")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Footprint" "TS53YJ203MR10"
+		(at -0.3 -5.025 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "069a6c7d-21f3-4768-b1a0-fe1f3d5ffd60")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afcef64a-dccc-4452-8268-bf554f0f40fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b641d1d-9323-4b6a-b1a2-d270abf42508")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8513b089-bc45-4a2f-967d-0e011abc88b6")
+	)
+	(fp_line
+		(start -1.4 -2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d489aafa-7070-4e1b-a761-7bedc6d5e7b2")
+	)
+	(fp_line
+		(start 1.4 -2.5)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "edc3a8ad-318d-4c6d-93ca-d355255be1f9")
+	)
+	(fp_line
+		(start 2.5 2.4)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1807e1e-4962-4e1e-853c-6fb849cae120")
+	)
+	(fp_circle
+		(center 2.54 3.556)
+		(end 2.7432 3.556)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "a19a5d5d-06ed-4181-81df-c7caa93d0e43")
+	)
+	(fp_line
+		(start -2.5 -2.5)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b15b5388-e963-4423-af15-6962337725d7")
+	)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8712b984-ea82-4d5e-b3a7-6492eddc386c")
+	)
+	(fp_line
+		(start -2.413 -1.016)
+		(end 2.54 -1.016)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2db3635a-3a85-4fa0-b372-6e2a0a5fcc60")
+	)
+	(fp_line
+		(start -2.413 1.016)
+		(end 2.413 1.016)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3798f67f-585c-4e2c-a35d-7c3e934f8aa8")
+	)
+	(fp_line
+		(start 2.5 -2.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4d5e931-b11f-4c2f-8444-83a0c0de7634")
+	)
+	(fp_line
+		(start 2.5 2.5)
+		(end -2.5 2.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d7b3e61-add9-41ce-b47e-9d5e99eae24b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.3 -4.9 0)
+		(layer "F.Fab")
+		(uuid "2de97a4c-cace-403a-a725-b8eb1fbe8dc6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1.15 2.5)
+		(size 1.3 3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1bb66a75-59ec-426c-812c-af79f328a02f")
+	)
+	(pad "2" smd rect
+		(at 0 -2.5)
+		(size 2 3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0b039692-cabf-4ee7-98b3-64a4167e5bae")
+	)
+	(pad "3" smd rect
+		(at -1.15 2.5)
+		(size 1.3 3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ba16770f-5987-47bb-9296-34d23b46de54")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/TS53YJ203MR10.stp"
+		(offset
+			(xyz 0.3048 0.762 2.54)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 -100)
+		)
+	)
+)

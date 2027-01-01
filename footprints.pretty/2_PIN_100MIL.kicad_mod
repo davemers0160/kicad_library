@@ -1,0 +1,109 @@
+(footprint "2_PIN_100MIL"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.508 -2.286 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "81fca38e-eef8-456e-9433-a3679700a7b0")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" "2_PIN_100MIL"
+		(at -7.874 -4.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3518e37d-d8a1-4f1b-b4e1-e720fa488b46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at -7.874 -5.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87e61a7b-21ff-47a9-95a6-282ef77ecaa9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -7.874 -5.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82b21b0d-bcd4-48e4-808b-315473acebc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -7.874 -5.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de6b9ee9-a329-4f2d-867f-87ba3b9901ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.27 -1.27)
+		(end 1.27 3.81)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "06176c2a-a7c9-4b1b-b7c0-da34bc409321")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -7.874 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2361e33b-e96f-4d87-8101-92c760fca2b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.905 1.905)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "175087cc-1a9e-4b4f-aab6-d5b122f8eae3")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.905 1.905)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64112dc7-acef-4bf5-b8f5-fbf3ab98a7fa")
+	)
+)

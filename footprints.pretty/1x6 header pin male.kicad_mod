@@ -1,0 +1,152 @@
+(footprint "1x6 header pin male"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.47 -4.31 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3507da31-e297-4b99-a4d3-70adcbfcc1a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "1x6 header pin male"
+		(at 0.04 -7.48 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cb745cda-18c5-4ff7-8cae-9eac630725a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99224b20-c30c-46a6-8541-0bce212e71d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30e456b5-524b-4a26-8eb6-ce8281cf4dbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12f0e4ee-2e23-436a-8c34-3ca6c731c87f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.22 -1.19)
+		(end 13.99968 1.31)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "96064c12-8c02-4512-9a60-46039c3fd782")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.04 -5.98 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a8fa7cdc-438a-4046-a6cb-ddbbc635b3b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.03 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f7ac5678-de8b-4dd8-b8c6-d421426e90cc")
+	)
+	(pad "2" thru_hole circle
+		(at 2.57 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "35a49633-09f9-4759-8046-7d9fdca7e6b8")
+	)
+	(pad "3" thru_hole circle
+		(at 5.11 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f269c1c5-8884-4847-914d-1bfae922970a")
+	)
+	(pad "4" thru_hole circle
+		(at 7.65 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e0b876a5-b60a-4dc9-b65f-d957252e3af3")
+	)
+	(pad "5" thru_hole circle
+		(at 10.19 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "af0f60fc-287b-482a-8fc7-fcedd14f140a")
+	)
+	(pad "6" thru_hole circle
+		(at 12.73 0.06)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b2b88c85-1256-4c36-8197-5ce8b6353b73")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/6-Pin Header - Male - 2.54mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

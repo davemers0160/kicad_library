@@ -1,0 +1,136 @@
+(footprint "1x4 header pin male"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 3.84 -5.36 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c3f9bbe5-7ad7-42e4-924b-815d40859f75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "1x4 header pin male"
+		(at 3.84 -3.86 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b8eb17c5-d77b-4abc-ac3f-1228f4bf33cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 3.84 -4.86 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8fc27d8-46fc-4f1c-ab3b-7d740efdfcee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 3.84 -4.86 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e30b3b6c-daf5-4f04-9a01-c02544ca0a17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 3.84 -4.86 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4e583e-6222-4e7e-bfd0-e9778cd04f32")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.26 -1.21)
+		(end 8.86 1.29)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "35e335c6-327e-4284-94bf-1a28f049c0a9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.84 -2.36 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a809957c-ff0b-4f57-add2-87cd944db8fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -0.01 0.04)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8c64fd82-21b9-4712-a636-f761b291a1c5")
+	)
+	(pad "2" thru_hole circle
+		(at 2.53 0.04)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3c275470-e869-4707-aa20-7413c86bc94e")
+	)
+	(pad "3" thru_hole circle
+		(at 5.07 0.04)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4effa6e9-d932-489d-8323-8b058db26b8a")
+	)
+	(pad "4" thru_hole circle
+		(at 7.61 0.04)
+		(size 1.778 1.778)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "97c24765-55d3-4181-ad02-3528f5627d96")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/4-Pin Header - Male - 2.54mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

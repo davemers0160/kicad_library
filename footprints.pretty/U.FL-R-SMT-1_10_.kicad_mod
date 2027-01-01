@@ -1,0 +1,138 @@
+(footprint "U.FL-R-SMT-1_10_"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "U.FL-R-SMT-1(10)")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at -2.75 -2.35 0)
+		(layer "F.SilkS")
+		(uuid "5abbb4f6-2c80-4101-9b53-4a64e923c793")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "U.FL-R-SMT-1(10)"
+		(at 0.55 -4.75 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c28007a4-b572-4429-a2e4-0c82d9d031e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1d14d3d-aff0-4ba4-8d6f-6cba5116acdf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5eb5d2bd-ba83-4ecc-a4ab-04eb9ee13135")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "762dd38a-fe62-489b-9177-dba00afff8aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.3 -1.35)
+		(end -0.76967 -1.35)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2162760-ea13-49e2-86cc-bd961650166b")
+	)
+	(fp_line
+		(start -1.3 1.35)
+		(end 1.3 1.35)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ceb69e00-32e6-48a1-a8bf-a89c99b139ee")
+	)
+	(fp_line
+		(start 1.3 -1.35)
+		(end 0.788 -1.35)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a72207ae-48f5-4f37-8031-9a46c25faef1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.9 -7.45 0)
+		(layer "F.Fab")
+		(uuid "39d4d1b9-7b59-4941-a176-417fa079d663")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.475 0)
+		(size 1.05 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "118ed77a-a69d-4338-86d1-4925ff2b7537")
+	)
+	(pad "2" smd rect
+		(at 1.475 0)
+		(size 1.05 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0bd9ebd2-2892-4d6c-8a89-d85b6e1af2be")
+	)
+	(pad "3" smd rect
+		(at 0 -1.525 90)
+		(size 1.05 1.05)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "7d1f9723-ef55-451d-a85e-b75f2f54aef3")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/U.FL-R-SMT-1_10_.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

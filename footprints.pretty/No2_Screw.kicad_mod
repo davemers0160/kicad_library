@@ -1,0 +1,101 @@
+(footprint "No2_Screw"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 3.048 -3.048 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "67e86ee6-1bcf-4869-b3aa-e74931487899")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" "No2_Screw"
+		(at -8.5 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "54b41a48-aa50-4113-8236-7864115c1c03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at -8.5 -8.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7ba2dfc-b0b6-4c5d-9ae0-fa0452a0f2dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -8.5 -8.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "113b3755-4ba9-4a55-b8c7-f8e0e95797fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -8.5 -8.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c30a5a8-4b53-4f80-b4ea-75280fece42d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 2.54 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "e1f4628b-67ee-4d67-9794-27ca0217c4ff")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -8.5 -6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6674e622-0774-40ff-9673-3ab569b78c12")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.54 2.54)
+		(drill 2.54)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "58baefb0-ea47-446e-99a7-db232e5f198f")
+	)
+)

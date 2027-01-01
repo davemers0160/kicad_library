@@ -1,0 +1,121 @@
+(footprint "Wound_Transformer"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.112 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ecff10c2-a810-46d3-b2b8-84d92debc0db")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Value" "Wound_Transformer"
+		(at 0 -9.168 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8187865a-1ed0-4a75-b310-c6de0a8b8f79")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 -10.168 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41980254-aeb8-4724-a836-9d656e61b3ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 -10.168 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "592234b2-66f5-4f33-bb2c-abd4684c8cb7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 -10.168 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aff97b21-0404-4427-b8f2-880e9825ef14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.54 -6.35)
+		(end 2.54 6.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "c9671adf-84ec-4007-9382-c2cc9fac14ef")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -7.668 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5d1f8463-84e8-4b7e-b195-fe5d91303995")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.064 -3.556 90)
+		(size 5.08 2.54)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(zone_connect 2)
+		(uuid "40ca241a-da8f-4747-8d87-560ee1c57d5d")
+	)
+	(pad "2" smd rect
+		(at -4.064 3.048 90)
+		(size 5.08 2.54)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(zone_connect 2)
+		(uuid "bec1656e-82c2-428e-b746-ae5f24bab475")
+	)
+	(pad "3" smd rect
+		(at 4.064 3.048 90)
+		(size 5.08 2.54)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(zone_connect 2)
+		(uuid "5590cb43-9697-47e9-b2b2-e964cde66cae")
+	)
+	(pad "4" smd rect
+		(at 4.064 -3.556 90)
+		(size 5.08 2.54)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(zone_connect 2)
+		(uuid "94973ab1-8855-45d0-a1e1-97e4a75cea13")
+	)
+)

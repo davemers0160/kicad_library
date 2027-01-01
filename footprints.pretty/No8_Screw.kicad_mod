@@ -1,0 +1,102 @@
+(footprint "No8_Screw"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.508 -3.556 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0d4dfb93-f80f-4020-968e-dedfbffdac4b")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(property "Value" "No8_Screw"
+		(at -11.85 -6.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "af73939b-dd98-4d6d-9210-d48919dae9a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "No8_Screw"
+		(at -11.85 -7.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1236ff67-8fd3-483e-a285-905ea785c9e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -11.85 -7.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "173216ff-9b4a-431b-9ec0-0eb81dd7b820")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -11.85 -7.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04426a64-1eec-4edc-a1c4-2fc37fd74773")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_text user "${REFERENCE}"
+		(at -11.85 -4.95 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7f9e6896-ce8b-4a8c-81c7-1c65fc42fd38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "#8"
+		(at -0.508 4.064 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8353dcd2-bcfc-483b-8092-8d8e89ee883b")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5.08 5.08)
+		(drill 4.572)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "9f190bbd-35ea-41b5-ab9d-5701c4a47fbe")
+	)
+)

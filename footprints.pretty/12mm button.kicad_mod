@@ -1,0 +1,136 @@
+(footprint "12mm button"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 5.82 -11.01 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0ab0cbc6-898c-4aba-a732-8b8c3e06558a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "12mm button"
+		(at 5.66 -8.84 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "73be1fa4-1123-4188-8b88-e9ffcf80ee5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0.37 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cf4a5c3-e544-452c-a6e8-3c27e0adf34b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.37 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0fab807d-f23f-4ca7-aebc-215a7fd74812")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.37 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2e4e22d-ddc3-424b-9709-b370bd80056a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start 0.2 -3.5)
+		(end 12.2 8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "c8bdcfa9-f339-4708-85cb-280d7c5d1caf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.21 -5.89 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1131b8b3-7994-4ece-87a4-086225a41ce8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.55 0)
+		(size 3.1 1.6)
+		(layers "F.Cu" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "eaea9974-4049-442a-a55b-eb729d22bb70")
+	)
+	(pad "2" smd roundrect
+		(at 13.95 0)
+		(size 3.1 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "5e777c1b-b62f-4fa4-a34d-c0816833a4a6")
+	)
+	(pad "3" smd roundrect
+		(at -1.55 5)
+		(size 3.1 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "9dbca32c-f664-4375-a19f-f3c5bc12c892")
+	)
+	(pad "4" smd roundrect
+		(at 13.95 5)
+		(size 3.1 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "dbf5d9e1-8131-43e6-91d6-8dcc545ca00f")
+	)
+	(model "${CUSTOM_LIBRARY_PATH}/3D_models/12mm switch.step"
+		(offset
+			(xyz 6.2 -2.5 3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

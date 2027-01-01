@@ -1,0 +1,18 @@
+(footprint "simple_square_pad" (version 20211014) (generator pcbnew)
+  (layer "F.Cu")
+  (tedit 0)
+  (attr through_hole)
+  (fp_text reference "REF**" (at 0.5334 -2.1844 unlocked) (layer "F.SilkS")
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp d964cd08-538e-4a8a-9972-b8f652aa12a8)
+  )
+  (fp_text value "simple_pad" (at 0 1 unlocked) (layer "F.Fab") hide
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp 022b7fab-64e9-4ff4-848f-f712c40b5031)
+  )
+  (fp_text user "${REFERENCE}" (at 0 2.5 unlocked) (layer "F.Fab") hide
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp 199977df-1475-4ce1-b830-4cf065080645)
+  )
+  (pad "1" thru_hole rect (at 0 0) (size 2.032 2.032) (drill 1.0668) (layers *.Cu *.Mask) (tstamp 19f75e6b-90b1-430d-8845-387821da48a7))
+)
